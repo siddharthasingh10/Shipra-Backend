@@ -8,6 +8,7 @@ const OTP_EXPIRY_MIN = parseInt(process.env.OTP_EXPIRY_MIN || "5", 10);
 
 // Initialize Resend
 const resend = new Resend(process.env.RESEND_API_KEY);
+console.log(process.env.RESEND_API_KEY ? "✅ Resend initialized" : "❌ Resend API key missing");
 
 // in-memory OTP store
 const otpStore = new Map();
